@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-30 09:05:39",
+ "generated_at": "2026-11-30 15:14:19",
  "portfolio": {
-  "avg_score": 53.28,
+  "avg_score": 57.0,
   "up_count": 20,
   "down_count": 5,
-  "total_main": 42011245.0,
+  "total_main": 1100931153.0,
   "shanghai": {
    "name": "上证指数",
    "ths": "1A0001",
@@ -26,10 +26,10 @@
     "turnover": 1.32,
     "pe": 16.78,
     "pb": 0.0,
-    "mktcap": 644783.42,
-    "float_mktcap": 578157.57
+    "mktcap": 644783.36,
+    "float_mktcap": 578157.53
    },
-   "score": 61,
+   "score": 69,
    "trend": "偏多",
    "action": "观察",
    "risk": "低",
@@ -46,13 +46,13 @@
    },
    "support": 3534.6997699999997,
    "resistance": 3701.59,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 8124145664.0,
+   "main_ratio": 0.7420529159736229,
    "narrative": ""
   },
   "count": 25
  },
- "summary": "今日自选股整体偏中性，20 涨 5 跌，已统计标的主力资金合计 净流入 0.42 亿。 上证指数 3674.49（+1.89%），大盘环境偏暖。",
+ "summary": "今日自选股整体偏中性，20 涨 5 跌，已统计标的主力资金合计 净流入 11.01 亿。 上证指数 3674.49（+1.89%），大盘环境偏暖。",
  "items": [
   {
    "name": "赣锋锂业",
@@ -123,7 +123,7 @@
     "mktcap": 1002.97,
     "float_mktcap": 975.54
    },
-   "score": 27,
+   "score": 35,
    "trend": "偏空",
    "action": "减仓/回避",
    "risk": "低",
@@ -140,8 +140,8 @@
    },
    "support": 45.82235,
    "resistance": 54.5,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 42144046.0,
+   "main_ratio": 1.5357386069629986,
    "narrative": ""
   },
   {
@@ -168,9 +168,9 @@
     "mktcap": 10124.42,
     "float_mktcap": 9322.23
    },
-   "score": 32,
+   "score": 40,
    "trend": "偏空",
-   "action": "减仓/回避",
+   "action": "观望/高抛低吸",
    "risk": "低",
    "indicators": {
     "ma5": 214.94,
@@ -185,8 +185,8 @@
    },
    "support": 231.66661000000002,
    "resistance": 272.19,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 71189664.0,
+   "main_ratio": 0.44231276176819073,
    "narrative": ""
   },
   {
@@ -213,7 +213,7 @@
     "mktcap": 111.0,
     "float_mktcap": 111.0
    },
-   "score": 37,
+   "score": 45,
    "trend": "偏空",
    "action": "观望/高抛低吸",
    "risk": "中",
@@ -230,8 +230,8 @@
    },
    "support": 9.35459,
    "resistance": 10.51,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 6197039.0,
+   "main_ratio": 2.273058357480835,
    "narrative": ""
   },
   {
@@ -258,9 +258,9 @@
     "mktcap": 315.87,
     "float_mktcap": 258.86
    },
-   "score": 45,
+   "score": 53,
    "trend": "修复中",
-   "action": "观望/高抛低吸",
+   "action": "持有/观望",
    "risk": "低",
    "indicators": {
     "ma5": 21.752,
@@ -275,8 +275,8 @@
    },
    "support": 22.461109999999998,
    "resistance": 25.3,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 29386695.0,
+   "main_ratio": 4.6003686657587,
    "narrative": ""
   },
   {
@@ -303,10 +303,10 @@
     "mktcap": 419.61,
     "float_mktcap": 419.61
    },
-   "score": 32,
+   "score": 24,
    "trend": "偏空",
    "action": "减仓/回避",
-   "risk": "低",
+   "risk": "高",
    "indicators": {
     "ma5": 37.664,
     "ma10": 38.96,
@@ -320,8 +320,8 @@
    },
    "support": 43.099419999999995,
    "resistance": 52.35,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": -87221415.0,
+   "main_ratio": -5.68162166563528,
    "narrative": ""
   },
   {
@@ -348,7 +348,7 @@
     "mktcap": 1526.67,
     "float_mktcap": 1339.11
    },
-   "score": 65,
+   "score": 73,
    "trend": "偏多",
    "action": "持有",
    "risk": "高",
@@ -365,8 +365,8 @@
    },
    "support": 33.08529,
    "resistance": 36.7,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 349257552.0,
+   "main_ratio": 7.383943035459074,
    "narrative": ""
   },
   {
@@ -393,7 +393,7 @@
     "mktcap": 568.32,
     "float_mktcap": 568.32
    },
-   "score": 65,
+   "score": 73,
    "trend": "偏多",
    "action": "持有",
    "risk": "高",
@@ -410,8 +410,8 @@
    },
    "support": 264.38636,
    "resistance": 315.95,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 263778512.0,
+   "main_ratio": 5.71653209255555,
    "narrative": ""
   },
   {
@@ -438,7 +438,7 @@
     "mktcap": 1529.77,
     "float_mktcap": 1362.07
    },
-   "score": 71,
+   "score": 63,
    "trend": "偏多",
    "action": "持有",
    "risk": "低",
@@ -455,8 +455,8 @@
    },
    "support": 53.561409999999995,
    "resistance": 58.83,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": -2462048.0,
+   "main_ratio": -0.08708986848342071,
    "narrative": ""
   },
   {
@@ -483,25 +483,25 @@
     "mktcap": 2.96,
     "float_mktcap": 2.96
    },
-   "score": 35,
+   "score": 43,
    "trend": "偏空",
-   "action": "减仓/回避",
+   "action": "观望/高抛低吸",
    "risk": "低",
    "indicators": {
-    "ma5": 1.0782,
-    "ma10": 1.0864,
-    "ma20": 1.0912000000000002,
-    "ma60": 1.0946166666666668,
-    "macd_dif": -0.0038978058839662655,
-    "macd_dea": -0.002102347644284456,
-    "macd_hist": -0.0035909164793636187,
-    "rsi": 40.8450704225353,
-    "kdj_j": 25.336190930182383
+    "ma5": 1.0783999999999998,
+    "ma10": 1.0865,
+    "ma20": 1.09125,
+    "ma60": 1.0946333333333333,
+    "macd_dif": -0.0038180338143993797,
+    "macd_dea": -0.0020863932433372815,
+    "macd_hist": -0.0034632811421241964,
+    "rsi": 41.42857142857145,
+    "kdj_j": 27.49668475734262
    },
-   "support": 1.069376,
+   "support": 1.069425,
    "resistance": 1.114,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 343814.0,
+   "main_ratio": 3.3906706114398424,
    "narrative": ""
   },
   {
@@ -522,16 +522,16 @@
     "high": 1.359,
     "low": 1.346,
     "amount": 56779.0,
-    "turnover": 3.14,
+    "turnover": 3.17,
     "pe": 0.0,
     "pb": 0.0,
-    "mktcap": 181.19,
-    "float_mktcap": 181.19
+    "mktcap": 179.67,
+    "float_mktcap": 179.67
    },
-   "score": 25,
+   "score": 33,
    "trend": "空头",
    "action": "减仓/回避",
-   "risk": "高",
+   "risk": "低",
    "indicators": {
     "ma5": 1.3519999999999999,
     "ma10": 1.3613,
@@ -545,8 +545,8 @@
    },
    "support": 1.339856,
    "resistance": 1.397,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 6548837.0,
+   "main_ratio": 1.1533906902199758,
    "narrative": ""
   },
   {
@@ -567,31 +567,31 @@
     "high": 1.072,
     "low": 1.06,
     "amount": 580.0,
-    "turnover": 3.87,
+    "turnover": 3.9,
     "pe": 0.0,
     "pb": 0.0,
-    "mktcap": 1.5,
-    "float_mktcap": 1.5
+    "mktcap": 1.49,
+    "float_mktcap": 1.49
    },
-   "score": 35,
+   "score": 40,
    "trend": "偏空",
-   "action": "减仓/回避",
+   "action": "观望/高抛低吸",
    "risk": "低",
    "indicators": {
-    "ma5": 1.0674,
-    "ma10": 1.0749,
-    "ma20": 1.07915,
-    "ma60": 1.0820833333333333,
-    "macd_dif": -0.0034967850102987086,
-    "macd_dea": -0.0018843878753435463,
-    "macd_hist": -0.0032247942699103246,
-    "rsi": 40.909090909090935,
-    "kdj_j": 33.31149983347517
+    "ma5": 1.0668,
+    "ma10": 1.0746,
+    "ma20": 1.0790000000000002,
+    "ma60": 1.0820333333333332,
+    "macd_dif": -0.003736101257778568,
+    "macd_dea": -0.0019322511352122106,
+    "macd_hist": -0.0036077002451327146,
+    "rsi": 39.13043478260866,
+    "kdj_j": 27.17114895628194
    },
-   "support": 1.057567,
+   "support": 1.0574200000000002,
    "resistance": 1.101,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 23442.0,
+   "main_ratio": 0.4041724137931035,
    "narrative": ""
   },
   {
@@ -618,25 +618,25 @@
     "mktcap": 11617.52,
     "float_mktcap": 2714.41
    },
-   "score": 86,
+   "score": 78,
    "trend": "多头",
    "action": "持有/低吸",
-   "risk": "高",
+   "risk": "低",
    "indicators": {
     "ma5": 127.022,
     "ma10": 123.297,
     "ma20": 116.13550000000001,
     "ma60": 113.61033333333333,
-    "macd_dif": 5.596162931454984,
-    "macd_dea": 3.361276770201435,
-    "macd_hist": 4.469772322507098,
+    "macd_dif": 5.596162931659066,
+    "macd_dea": 3.361276770501564,
+    "macd_hist": 4.469772322315004,
     "rsi": 71.08561075041521,
     "kdj_j": 85.24489934733228
    },
    "support": 113.81279,
    "resistance": 139.98,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": -281791456.0,
+   "main_ratio": -2.3267340267508216,
    "narrative": ""
   },
   {
@@ -663,9 +663,9 @@
     "mktcap": 1708.5,
     "float_mktcap": 1216.5
    },
-   "score": 60,
+   "score": 68,
    "trend": "偏多",
-   "action": "持有/观望",
+   "action": "持有",
    "risk": "高",
    "indicators": {
     "ma5": 76.508,
@@ -680,8 +680,8 @@
    },
    "support": 78.39264999999999,
    "resistance": 100.86,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 118094304.0,
+   "main_ratio": 0.7679546774337241,
    "narrative": ""
   },
   {
@@ -708,9 +708,9 @@
     "mktcap": 1034.4,
     "float_mktcap": 1029.06
    },
-   "score": 60,
+   "score": 68,
    "trend": "偏多",
-   "action": "持有/观望",
+   "action": "持有",
    "risk": "高",
    "indicators": {
     "ma5": 37.086,
@@ -725,8 +725,8 @@
    },
    "support": 39.00106,
    "resistance": 46.9,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 246663648.0,
+   "main_ratio": 2.829224194292085,
    "narrative": ""
   },
   {
@@ -753,7 +753,7 @@
     "mktcap": 544.88,
     "float_mktcap": 544.88
    },
-   "score": 66,
+   "score": 74,
    "trend": "偏多",
    "action": "持有",
    "risk": "中",
@@ -770,8 +770,8 @@
    },
    "support": 10.370849999999999,
    "resistance": 11.45,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 34543659.0,
+   "main_ratio": 2.8940490612511622,
    "narrative": ""
   },
   {
@@ -795,10 +795,10 @@
     "turnover": 1.32,
     "pe": 16.78,
     "pb": 0.0,
-    "mktcap": 644783.42,
-    "float_mktcap": 578157.57
+    "mktcap": 644783.36,
+    "float_mktcap": 578157.53
    },
-   "score": 61,
+   "score": 69,
    "trend": "偏多",
    "action": "观察",
    "risk": "低",
@@ -815,8 +815,8 @@
    },
    "support": 3534.6997699999997,
    "resistance": 3701.59,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 8124145664.0,
+   "main_ratio": 0.7420529159736229,
    "narrative": ""
   },
   {
@@ -843,7 +843,7 @@
     "mktcap": 146612.41,
     "float_mktcap": 134696.46
    },
-   "score": 61,
+   "score": 69,
    "trend": "偏多",
    "action": "观察",
    "risk": "中",
@@ -860,8 +860,8 @@
    },
    "support": 6237.90727,
    "resistance": 6819.12,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 14381988608.0,
+   "main_ratio": 3.4558214040079727,
    "narrative": ""
   },
   {
@@ -888,7 +888,7 @@
     "mktcap": 519262.35,
     "float_mktcap": 492577.51
    },
-   "score": 66,
+   "score": 74,
    "trend": "偏多",
    "action": "观察",
    "risk": "低",
@@ -905,8 +905,8 @@
    },
    "support": 3935.03173,
    "resistance": 4136.8,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 7141969920.0,
+   "main_ratio": 1.01575492299032,
    "narrative": ""
   },
   {
@@ -978,7 +978,7 @@
     "mktcap": 149699.64,
     "float_mktcap": 119177.95
    },
-   "score": 66,
+   "score": 74,
    "trend": "偏多",
    "action": "观察",
    "risk": "中",
@@ -995,8 +995,8 @@
    },
    "support": 2341.07251,
    "resistance": 2625.98,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 9405603840.0,
+   "main_ratio": 1.4496432195469087,
    "narrative": ""
   },
   {
@@ -1023,9 +1023,9 @@
     "mktcap": 83.06,
     "float_mktcap": 70.21
    },
-   "score": 60,
+   "score": 68,
    "trend": "偏多",
-   "action": "持有/观望",
+   "action": "持有",
    "risk": "高",
    "indicators": {
     "ma5": 9.018,
@@ -1040,8 +1040,8 @@
    },
    "support": 9.17476,
    "resistance": 9.96,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 36725269.0,
+   "main_ratio": 17.36419338061466,
    "narrative": ""
   },
   {
@@ -1068,7 +1068,7 @@
     "mktcap": 2739.62,
     "float_mktcap": 2694.87
    },
-   "score": 82,
+   "score": 90,
    "trend": "多头",
    "action": "持有/低吸",
    "risk": "高",
@@ -1085,8 +1085,8 @@
    },
    "support": 243.36487,
    "resistance": 295.0,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 540584208.0,
+   "main_ratio": 4.626491141285836,
    "narrative": ""
   },
   {
@@ -1113,7 +1113,7 @@
     "mktcap": 1780.99,
     "float_mktcap": 1777.01
    },
-   "score": 70,
+   "score": 62,
    "trend": "偏多",
    "action": "持有",
    "risk": "低",
@@ -1130,8 +1130,8 @@
    },
    "support": 124.08466,
    "resistance": 171.0,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": -1030187712.0,
+   "main_ratio": -6.825956649158737,
    "narrative": ""
   },
   {
@@ -1158,7 +1158,7 @@
     "mktcap": 2727.77,
     "float_mktcap": 2226.26
    },
-   "score": 49,
+   "score": 57,
    "trend": "修复中",
    "action": "持有/观望",
    "risk": "低",
@@ -1175,8 +1175,8 @@
    },
    "support": 12.513129999999999,
    "resistance": 14.37,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 116378448.0,
+   "main_ratio": 3.7002040576244997,
    "narrative": ""
   },
   {
@@ -1203,10 +1203,10 @@
     "mktcap": 1177.43,
     "float_mktcap": 1177.43
    },
-   "score": 32,
+   "score": 24,
    "trend": "偏空",
    "action": "减仓/回避",
-   "risk": "低",
+   "risk": "高",
    "indicators": {
     "ma5": 31.784000000000002,
     "ma10": 31.994,
@@ -1220,8 +1220,8 @@
    },
    "support": 33.437110000000004,
    "resistance": 37.38,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": -93493814.0,
+   "main_ratio": -5.012186261948288,
    "narrative": ""
   },
   {
@@ -1248,9 +1248,9 @@
     "mktcap": 6.47,
     "float_mktcap": 6.47
    },
-   "score": 66,
+   "score": 58,
    "trend": "偏多",
-   "action": "持有",
+   "action": "持有/观望",
    "risk": "低",
    "indicators": {
     "ma5": 1.3866,
@@ -1265,8 +1265,8 @@
    },
    "support": 1.3717059999999999,
    "resistance": 1.611,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": -3752182.0,
+   "main_ratio": -2.267042474774938,
    "narrative": ""
   },
   {
@@ -1295,31 +1295,31 @@
     "high": 0.782,
     "low": 0.773,
     "amount": 31175.0,
-    "turnover": 4.67,
+    "turnover": 4.73,
     "pe": 0.0,
     "pb": 0.0,
-    "mktcap": 66.9,
-    "float_mktcap": 66.9
+    "mktcap": 66.03,
+    "float_mktcap": 66.03
    },
-   "score": 55,
+   "score": 63,
    "trend": "偏多",
-   "action": "持有/观望",
+   "action": "持有",
    "risk": "高",
    "indicators": {
-    "ma5": 0.7054,
-    "ma10": 0.7195,
-    "ma20": 0.71815,
-    "ma60": 0.8273666666666667,
-    "macd_dif": -0.018184157979631688,
-    "macd_dea": -0.026200550347515138,
-    "macd_hist": 0.0160327847357669,
-    "rsi": 56.17128463476071,
+    "ma5": 0.7058,
+    "ma10": 0.7197,
+    "ma20": 0.71825,
+    "ma60": 0.8274,
+    "macd_dif": -0.018024613811923884,
+    "macd_dea": -0.026168641503601042,
+    "macd_hist": 0.016288055383354316,
+    "rsi": 56.390977443609025,
     "kdj_j": 82.58752568110847
    },
-   "support": 0.7037869999999999,
+   "support": 0.7038850000000001,
    "resistance": 0.797,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 106587700.0,
+   "main_ratio": 34.19012028869286,
    "narrative": ""
   },
   {
@@ -1346,25 +1346,25 @@
     "mktcap": 185.07,
     "float_mktcap": 185.07
    },
-   "score": 55,
+   "score": 63,
    "trend": "偏多",
-   "action": "持有/观望",
+   "action": "持有",
    "risk": "高",
    "indicators": {
-    "ma5": 0.7854,
-    "ma10": 0.8005000000000001,
-    "ma20": 0.79855,
-    "ma60": 0.9195166666666666,
-    "macd_dif": -0.01978504615434462,
-    "macd_dea": -0.02898961836627499,
-    "macd_hist": 0.01840914442386074,
-    "rsi": 56.502242152466366,
+    "ma5": 0.7856,
+    "ma10": 0.8006,
+    "ma20": 0.7986,
+    "ma60": 0.9195333333333333,
+    "macd_dif": -0.01970527406436806,
+    "macd_dea": -0.028973663935313882,
+    "macd_hist": 0.01853677974189164,
+    "rsi": 56.59955257270693,
     "kdj_j": 83.5004207216169
    },
-   "support": 0.7825789999999999,
+   "support": 0.782628,
    "resistance": 0.887,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 435130418.0,
+   "main_ratio": 33.51204285175173,
    "narrative": ""
   },
   {
@@ -1391,9 +1391,9 @@
     "mktcap": 4658.58,
     "float_mktcap": 3796.49
    },
-   "score": 70,
+   "score": 78,
    "trend": "偏多",
-   "action": "持有",
+   "action": "持有/低吸",
    "risk": "低",
    "indicators": {
     "ma5": 148.316,
@@ -1408,8 +1408,8 @@
    },
    "support": 144.03010999999998,
    "resistance": 157.8,
-   "main_flow": 0,
-   "main_ratio": 0.0,
+   "main_flow": 154251280.0,
+   "main_ratio": 2.6496417645351182,
    "narrative": ""
   }
  ]
