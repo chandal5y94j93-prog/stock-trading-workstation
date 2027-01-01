@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01 07:44:33",
+ "generated_at": "2027-01-01 12:35:40",
  "portfolio": {
-  "avg_score": 55.92,
+  "avg_score": 56.24,
   "up_count": 20,
   "down_count": 5,
-  "total_main": 148243148.0,
+  "total_main": 184301631.0,
   "shanghai": {
    "name": "上证指数",
    "ths": "1A0001",
@@ -52,7 +52,7 @@
   },
   "count": 25
  },
- "summary": "今日自选股整体偏中性，20 涨 5 跌，已统计标的主力资金合计 净流入 1.48 亿。 上证指数 3610.97（+0.76%），大盘环境偏暖。",
+ "summary": "今日自选股整体偏中性，20 涨 5 跌，已统计标的主力资金合计 净流入 1.84 亿。 上证指数 3610.97（+0.76%），大盘环境偏暖。",
  "items": [
   {
    "name": "赣锋锂业",
@@ -213,7 +213,7 @@
     "mktcap": 118.78,
     "float_mktcap": 118.78
    },
-   "score": 89,
+   "score": 81,
    "trend": "多头",
    "action": "持有/低吸",
    "risk": "高",
@@ -230,8 +230,8 @@
    },
    "support": 9.085579999999998,
    "resistance": 10.08,
-   "main_flow": 9916497.0,
-   "main_ratio": 4.311707900343493,
+   "main_flow": 0,
+   "main_ratio": 0.0,
    "narrative": ""
   },
   {
@@ -258,9 +258,9 @@
     "mktcap": 368.63,
     "float_mktcap": 302.1
    },
-   "score": 61,
+   "score": 69,
    "trend": "多头",
-   "action": "持有/观望",
+   "action": "持有",
    "risk": "低",
    "indicators": {
     "ma5": 26.394,
@@ -275,8 +275,8 @@
    },
    "support": 24.2599,
    "resistance": 28.11,
-   "main_flow": -22819233.0,
-   "main_ratio": -2.5708915051825145,
+   "main_flow": 0,
+   "main_ratio": 0.0,
    "narrative": ""
   },
   {
@@ -303,7 +303,7 @@
     "mktcap": 454.31,
     "float_mktcap": 454.31
    },
-   "score": 39,
+   "score": 47,
    "trend": "偏空",
    "action": "观望/高抛低吸",
    "risk": "低",
@@ -320,8 +320,8 @@
    },
    "support": 42.04053,
    "resistance": 45.45,
-   "main_flow": -23155747.0,
-   "main_ratio": -1.7142754449347035,
+   "main_flow": 0,
+   "main_ratio": 0.0,
    "narrative": ""
   },
   {
